@@ -3,7 +3,7 @@
 
 ## 5.1 Créer un Événement
 
-Pour créer un nouvel Événement, cliquez sur <img src="images/Button_New_Item.png" height="22" alt="Button_New_Item" align="absmiddle"> à gauche de la scène des Événements (voir figure [15](FR-4-Ouvrir-ChronoModel#fig-15)). Une fenêtre s’ouvre pour vous demander le nom de ce nouvel Événement. Appelons-le par exemple « My Event 1 ». Une couleur est attribuée par défaut au nouvel Événement, mais vous pouvez la changer. Cliquez sur la couleur proposée et choisissez-en une nouvelle dans la fenêtre `Colors`.
+Pour créer un nouvel Événement, cliquez sur <img src="images/Button_New_Item.png" height="22" alt="Button_New_Item" align="absmiddle"> à gauche de la scène des Événements (voir figure [15](4-fr-Ouvrir-ChronoModel#fig-15)). Une fenêtre s’ouvre pour vous demander le nom de ce nouvel Événement. Appelons-le par exemple « My Event 1 ». Une couleur est attribuée par défaut au nouvel Événement, mais vous pouvez la changer. Cliquez sur la couleur proposée et choisissez-en une nouvelle dans la fenêtre `Colors`.
 
 <table><tr><td align="center" width="50%"><img src="images/CreationEvent_NewEventNaming.png" width="100%" alt="CreationEvent_NewEventNaming"></td><td align="center" width="50%"><img src="images/CreationEvent_NewEventChoosingColor.png" width="100%" alt="CreationEvent_NewEventChoosingColor"></td></tr><tr><td align="center"><em><a name="fig-21"></a><b>Figure 21</b> : Boîte de dialogue de création d’un Événement</em></td><td align="center"><em><a name="fig-22"></a><b>Figure 22</b> : Boîte de dialogue de choix de la couleur de l’Événement</em></td></tr></table>
 
@@ -11,7 +11,7 @@ Après validation, l’Événement apparaît dans la scène des Événements (vo
 
 ## 5.2 Modifier un Événement
 
-Lorsque l’Événement est sélectionné dans la scène des Événements, c’est-à-dire entouré d’un contour rouge, ses propriétés sont affichées à droite de la fenêtre grâce au bouton <img src="images/Button_Properties.png" height="22" alt="Button_Properties" align="absmiddle"> situé dans le panneau de gauche. Vous pouvez y modifier le nom et la couleur de l’Événement. Depuis la version 4, l’échantillonneur MCMC des Événements n’est plus choisi par l’utilisateur : chaque Événement est mis à jour par une mise à jour par blocs site par site de $(t_i, \sigma_{t_i}, \delta_i)$, avec des noyaux de proposition mixtes pour $t_i$ et $\sigma_{t_i}$ (voir l’onglet **`Model Description`** du Log, section [13.1](FR-13-Log#131-description-du-modèle)). Le modèle statistique des Événements (EDM1 ou EDM2) se règle dans les `Application Settings` (voir section [4.2.12](FR-4-Ouvrir-ChronoModel#4212-modèle-dévénement)).
+Lorsque l’Événement est sélectionné dans la scène des Événements, c’est-à-dire entouré d’un contour rouge, ses propriétés sont affichées à droite de la fenêtre grâce au bouton <img src="images/Button_Properties.png" height="22" alt="Button_Properties" align="absmiddle"> situé dans le panneau de gauche. Vous pouvez y modifier le nom et la couleur de l’Événement. Depuis la version 4, l’échantillonneur MCMC des Événements n’est plus choisi par l’utilisateur : chaque Événement est mis à jour par une mise à jour par blocs site par site de $(t_i, \sigma_{t_i}, \delta_i)$, avec des noyaux de proposition mixtes pour $t_i$ et $\sigma_{t_i}$ (voir l’onglet **`Model Description`** du Log, section [13.1](13-fr-Log#131-description-du-modèle)). Le modèle statistique des Événements (EDM1 ou EDM2) se règle dans les `Application Settings` (voir section [4.2.12](4-fr-Ouvrir-ChronoModel#4212-modèle-dévénement)).
 
 <p align="center">
 <img src="images/CreationEvent_NewEvent_EventScene.png" width="100%" alt="CreationEvent_NewEvent_EventScene">
@@ -70,24 +70,24 @@ D’autres courbes peuvent être ajoutées à ChronoModel depuis les `Applicatio
 
 | **Nom**  | **Référence** |
 | :------- | :------------ |
-| Uwsy98   | [Stuiver et al. (1998)](FR-Références#stuiver_intcal98_1998)     |
-| IntCal04 | [Reimer et al. (2004)](FR-Références#reimer_intcal04_2004)     |
-| Marine04 | [Hughen et al. (2004)](FR-Références#hughen_marine04_2004)     |
-| ShCal04  | [McCormac et al. (2004)](FR-Références#mccormac_shcal04_2004)     |
-| IntCal09 | [Reimer et al. (2009)](FR-Références#reimer_intcal09_2009)     |
-| Marine09 | [Reimer et al. (2009)](FR-Références#reimer_intcal09_2009)     |
-| IntCal13 | [Reimer et al. (2013)](FR-Références#reimer_intcal13_2013)     |
-| Marine13 | [Reimer et al. (2013)](FR-Références#reimer_intcal13_2013)     |
-| ShCal13  | [Hogg et al. (2013)](FR-Références#hogg_shcal13_2013)     |
-| IntCal20 | [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020)     |
-| Marine20 | [Heaton et al. (2020)](FR-Références#heaton_marine20marine_2020)     |
-| ShCal20  | [Hogg et al. (2020)](FR-Références#hogg_shcal20_2020)     |
+| Uwsy98   | [Stuiver et al. (1998)](Références#stuiver_intcal98_1998)     |
+| IntCal04 | [Reimer et al. (2004)](Références#reimer_intcal04_2004)     |
+| Marine04 | [Hughen et al. (2004)](Références#hughen_marine04_2004)     |
+| ShCal04  | [McCormac et al. (2004)](Références#mccormac_shcal04_2004)     |
+| IntCal09 | [Reimer et al. (2009)](Références#reimer_intcal09_2009)     |
+| Marine09 | [Reimer et al. (2009)](Références#reimer_intcal09_2009)     |
+| IntCal13 | [Reimer et al. (2013)](Références#reimer_intcal13_2013)     |
+| Marine13 | [Reimer et al. (2013)](Références#reimer_intcal13_2013)     |
+| ShCal13  | [Hogg et al. (2013)](Références#hogg_shcal13_2013)     |
+| IntCal20 | [Reimer et al. (2020)](Références#reimer_intcal20_2020)     |
+| Marine20 | [Heaton et al. (2020)](Références#heaton_marine20marine_2020)     |
+| ShCal20  | [Hogg et al. (2020)](Références#hogg_shcal20_2020)     |
 
 ***Tableau 1** : Courbes de référence pour la datation 14C disponibles dans ChronoModel*
 
 #### 5.3.1.1 Options avancées
 
-En cochant la case `Advanced` dans la même fenêtre (voir figure [27](#fig-27)), vous pouvez définir un *wiggle matching* pour la date (voir section [6.11.1](FR-6-Transfert-de-Données#6111-wiggle-matching)). Depuis la version 4, la méthode MCMC utilisée pour échantillonner la date calibrée n’est plus choisie par l’utilisateur (voir [Lanos et Philippe (2017)](FR-Références#lanos2017); [Lanos et Philippe (2018)](FR-Références#lanos2018) pour le détail des modèles).
+En cochant la case `Advanced` dans la même fenêtre (voir figure [27](#fig-27)), vous pouvez définir un *wiggle matching* pour la date (voir section [6.11.1](6-fr-Transfert-de-Données#6111-wiggle-matching)). Depuis la version 4, la méthode MCMC utilisée pour échantillonner la date calibrée n’est plus choisie par l’utilisateur (voir [Lanos et Philippe (2017)](Références#lanos2017); [Lanos et Philippe (2018)](Références#lanos2018) pour le détail des modèles).
 
 Une fois la mesure validée, ses caractéristiques apparaissent dans l’onglet des propriétés, comme le montre la figure [29](#fig-29) ; vous pouvez les modifier en double-cliquant sur son nom dans la liste des mesures.
 
@@ -125,18 +125,18 @@ Cliquez sur <img src="images/Button_Plugin_AM.png" height="22" alt="Button_Plugi
 
   - Si vous choisissez `Vector (I, D, F)` : saisissez les valeurs de l’inclinaison (`Inclination`), de la déclinaison (`Declination`), du champ (`Field`), de l’`alpha 95` associé, de l’erreur `Error F` et le nombre d’itérations (`Iterations`) de l’intégration.
 
-La calibration des mesures combinées `Directional (I, D)`, `Vector (I, F)` et `Vector (I, D, F)` suit la méthode décrite dans [Noukpoape (2024)](FR-Références#noukpoape2024).
+La calibration des mesures combinées `Directional (I, D)`, `Vector (I, F)` et `Vector (I, D, F)` suit la méthode décrite dans [Noukpoape (2024)](Références#noukpoape2024).
 
 Plusieurs courbes de référence sont disponibles dans ChronoModel. Elles sont listées dans le tableau 2. D’autres courbes peuvent être ajoutées depuis les `Application Settings`. La figure [31](#fig-31) montre la fenêtre permettant d’ajouter une nouvelle courbe de référence.
 
 | **Nom**           | **Référence** |
 | :---------------- | :------------ |
-| Gal2002Sph2014\_D | [Hervé et al. (2013)](FR-Références#herve2013a); [Hervé et al. (2013)](FR-Références#herve2013)     |
-| Gal2002Sph2014\_I | [Hervé et al. (2013)](FR-Références#herve2013a); [Hervé et al. (2013)](FR-Références#herve2013)     |
-| Gwh2013uni\_F     | [Hervé et al. (2013)](FR-Références#herve2013a); [Hervé et al. (2013)](FR-Références#herve2013)     |
-| Bulgaria\_D       | [Kovacheva et al. (2014)](FR-Références#kovacheva201479)     |
-| Bulgaria\_I       | [Kovacheva et al. (2014)](FR-Références#kovacheva201479)     |
-| Bulgaria\_F       | [Kovacheva et al. (2014)](FR-Références#kovacheva201479)     |
+| Gal2002Sph2014\_D | [Hervé et al. (2013)](Références#herve2013a); [Hervé et al. (2013)](Références#herve2013)     |
+| Gal2002Sph2014\_I | [Hervé et al. (2013)](Références#herve2013a); [Hervé et al. (2013)](Références#herve2013)     |
+| Gwh2013uni\_F     | [Hervé et al. (2013)](Références#herve2013a); [Hervé et al. (2013)](Références#herve2013)     |
+| Bulgaria\_D       | [Kovacheva et al. (2014)](Références#kovacheva201479)     |
+| Bulgaria\_I       | [Kovacheva et al. (2014)](Références#kovacheva201479)     |
+| Bulgaria\_F       | [Kovacheva et al. (2014)](Références#kovacheva201479)     |
 
 ***Tableau 2** : Courbes de référence archéomagnétiques disponibles dans ChronoModel*
 
@@ -180,7 +180,7 @@ $$
 
 Si $a=c=0$ et $b=1$, alors $g(t)=t$, c’est-à-dire que la fonction de calibration est l’identité (pas de calibration), voir figure [35](#fig-35). C’est le choix par défaut, qui correspond à l’option `None`.  
 Vous pouvez aussi définir votre propre courbe de calibration avec l’option `Build your equation`. Les paramètres $a$, $b$ et $c$ peuvent alors être modifiés.  
-Depuis la version 1.5 de ChronoModel, une troisième option existe : vous pouvez charger un fichier CSV contenant une autre courbe de calibration (figure [34](#fig-34)). Pour cela, choisissez la dernière option, `Use custom curve file`, et choisissez un fichier dans la liste déroulante. Si votre fichier n’est pas encore présent dans ChronoModel, ajoutez-le (ou supprimez un autre fichier) depuis la fenêtre `Application Settings`. La figure [13](FR-4-Ouvrir-ChronoModel#fig-13) montre la fenêtre permettant d’ajouter une nouvelle courbe de référence.  
+Depuis la version 1.5 de ChronoModel, une troisième option existe : vous pouvez charger un fichier CSV contenant une autre courbe de calibration (figure [34](#fig-34)). Pour cela, choisissez la dernière option, `Use custom curve file`, et choisissez un fichier dans la liste déroulante. Si votre fichier n’est pas encore présent dans ChronoModel, ajoutez-le (ou supprimez un autre fichier) depuis la fenêtre `Application Settings`. La figure [13](4-fr-Ouvrir-ChronoModel#fig-13) montre la fenêtre permettant d’ajouter une nouvelle courbe de référence.  
 <p align="center">
 <img src="images/Create_Mesure_Gauss.png" width="44%" alt="Create_Mesure_Gauss.png">
 </p>
@@ -237,36 +237,36 @@ Plusieurs courbes de calibration sont déjà disponibles dans ChronoModel. Elles
 
 | **Nom**              | **Référence**       |
 | :------------------- | :------------------ |
-| Uwsy98               | [Stuiver et al. (1998)](FR-Références#stuiver_intcal98_1998)           |
-| IntCal04             | [Reimer et al. (2004)](FR-Références#reimer_intcal04_2004)           |
-| Marine04             | [Hughen et al. (2004)](FR-Références#hughen_marine04_2004)           |
-| ShCal04              | [McCormac et al. (2004)](FR-Références#mccormac_shcal04_2004)           |
-| IntCal09             | [Reimer et al. (2009)](FR-Références#reimer_intcal09_2009)           |
-| Marine09             | [Reimer et al. (2009)](FR-Références#reimer_intcal09_2009)           |
-| IntCal13             | [Reimer et al. (2013)](FR-Références#reimer_intcal13_2013)           |
-| Marine13             | [Reimer et al. (2013)](FR-Références#reimer_intcal13_2013)           |
-| ShCal13              | [Hogg et al. (2013)](FR-Références#hogg_shcal13_2013)           |
-| IntCal20             | [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020)           |
-| Marine20             | [Heaton et al. (2020)](FR-Références#heaton_marine20marine_2020)           |
-| ShCal20              | [Hogg et al. (2020)](FR-Références#hogg_shcal20_2020)           |
-| Great\_Barrier\_Reef | [Wu et al. (2021)](FR-Références#wu_surface_2021)           |
-| Kueppers04           | [Kueppers et al. (2004)](FR-Références#kueppers_dead_2004)           |
-| Kure\_Atoll          | [Andrews et al. (2016)](FR-Références#andrews_bomb_2016)           |
-| Levin                | [Levin et Kromer (2004)](FR-Références#levin_tropospheric_2004)           |
-| bomb04NH1            | [Hua et al. (2004)](FR-Références#hua_radiocarbon_2004)           |
-| bomb04NH2            | [Hua et al. (2004)](FR-Références#hua_radiocarbon_2004)           |
-| bomb04NH3            | [Hua et al. (2004)](FR-Références#hua_radiocarbon_2004)           |
-| bomb04SH             | [Hua et al. (2004)](FR-Références#hua_radiocarbon_2004)           |
-| bomb13nh1            | [Hua et al. (2013)](FR-Références#hua_atmospheric_2013) [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020) |
-| bomb13nh2            | [Hua et al. (2013)](FR-Références#hua_atmospheric_2013) [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020) |
-| bomb13nh3            | [Hua et al. (2013)](FR-Références#hua_atmospheric_2013) [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020) |
-| bomb13sh12           | [Hua et al. (2013)](FR-Références#hua_atmospheric_2013) [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020) |
-| bomb13sh3            | [Hua et al. (2013)](FR-Références#hua_atmospheric_2013) [Reimer et al. (2020)](FR-Références#reimer_intcal20_2020) |
-| bomb21NHZ1           | [Hua et al. (2021)](FR-Références#hua_atmospheric_2021)           |
-| bomb21NHZ2           | [Hua et al. (2021)](FR-Références#hua_atmospheric_2021)           |
-| bomb21NHZ3           | [Hua et al. (2021)](FR-Références#hua_atmospheric_2021)           |
-| bomb21SHZ1           | [Hua et al. (2021)](FR-Références#hua_atmospheric_2021)           |
-| bomb21SHZ3           | [Hua et al. (2021)](FR-Références#hua_atmospheric_2021)           |
+| Uwsy98               | [Stuiver et al. (1998)](Références#stuiver_intcal98_1998)           |
+| IntCal04             | [Reimer et al. (2004)](Références#reimer_intcal04_2004)           |
+| Marine04             | [Hughen et al. (2004)](Références#hughen_marine04_2004)           |
+| ShCal04              | [McCormac et al. (2004)](Références#mccormac_shcal04_2004)           |
+| IntCal09             | [Reimer et al. (2009)](Références#reimer_intcal09_2009)           |
+| Marine09             | [Reimer et al. (2009)](Références#reimer_intcal09_2009)           |
+| IntCal13             | [Reimer et al. (2013)](Références#reimer_intcal13_2013)           |
+| Marine13             | [Reimer et al. (2013)](Références#reimer_intcal13_2013)           |
+| ShCal13              | [Hogg et al. (2013)](Références#hogg_shcal13_2013)           |
+| IntCal20             | [Reimer et al. (2020)](Références#reimer_intcal20_2020)           |
+| Marine20             | [Heaton et al. (2020)](Références#heaton_marine20marine_2020)           |
+| ShCal20              | [Hogg et al. (2020)](Références#hogg_shcal20_2020)           |
+| Great\_Barrier\_Reef | [Wu et al. (2021)](Références#wu_surface_2021)           |
+| Kueppers04           | [Kueppers et al. (2004)](Références#kueppers_dead_2004)           |
+| Kure\_Atoll          | [Andrews et al. (2016)](Références#andrews_bomb_2016)           |
+| Levin                | [Levin et Kromer (2004)](Références#levin_tropospheric_2004)           |
+| bomb04NH1            | [Hua et al. (2004)](Références#hua_radiocarbon_2004)           |
+| bomb04NH2            | [Hua et al. (2004)](Références#hua_radiocarbon_2004)           |
+| bomb04NH3            | [Hua et al. (2004)](Références#hua_radiocarbon_2004)           |
+| bomb04SH             | [Hua et al. (2004)](Références#hua_radiocarbon_2004)           |
+| bomb13nh1            | [Hua et al. (2013)](Références#hua_atmospheric_2013) [Reimer et al. (2020)](Références#reimer_intcal20_2020) |
+| bomb13nh2            | [Hua et al. (2013)](Références#hua_atmospheric_2013) [Reimer et al. (2020)](Références#reimer_intcal20_2020) |
+| bomb13nh3            | [Hua et al. (2013)](Références#hua_atmospheric_2013) [Reimer et al. (2020)](Références#reimer_intcal20_2020) |
+| bomb13sh12           | [Hua et al. (2013)](Références#hua_atmospheric_2013) [Reimer et al. (2020)](Références#reimer_intcal20_2020) |
+| bomb13sh3            | [Hua et al. (2013)](Références#hua_atmospheric_2013) [Reimer et al. (2020)](Références#reimer_intcal20_2020) |
+| bomb21NHZ1           | [Hua et al. (2021)](Références#hua_atmospheric_2021)           |
+| bomb21NHZ2           | [Hua et al. (2021)](Références#hua_atmospheric_2021)           |
+| bomb21NHZ3           | [Hua et al. (2021)](Références#hua_atmospheric_2021)           |
+| bomb21SHZ1           | [Hua et al. (2021)](Références#hua_atmospheric_2021)           |
+| bomb21SHZ3           | [Hua et al. (2021)](Références#hua_atmospheric_2021)           |
 
 ***Tableau 3** : Courbes de référence pour la datation F14C disponibles dans ChronoModel*
 
@@ -373,4 +373,4 @@ Vous pouvez déplacer une Donnée. Pour cela, maintenez la touche <kbd>⇧ Shift
 
 ---
 
-← [4 Ouvrir ChronoModel](FR-4-Ouvrir-ChronoModel) | [Manuel utilisateur](FR-Accueil) | [6 Transfert de Données](FR-6-Transfert-de-Données) →
+← [4 Ouvrir ChronoModel](4-fr-Ouvrir-ChronoModel) | [Manuel utilisateur](Accueil) | [6 Transfert de Données](6-fr-Transfert-de-Données) →

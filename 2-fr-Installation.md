@@ -33,4 +33,4 @@ Sur le site web (<https://chronomodel.com>), vous pouvez télécharger la versio
 
 ---
 
-← [1 Bienvenue dans ChronoModel](FR-1-Bienvenue-dans-ChronoModel) | [Manuel utilisateur](FR-Accueil) | [3 Désinstallation](FR-3-Désinstallation) →
+← [1 Bienvenue dans ChronoModel](1-fr-Bienvenue-dans-ChronoModel) | [Manuel utilisateur](Accueil) | [3 Désinstallation](3-fr-Désinstallation) →

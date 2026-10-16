@@ -88,4 +88,4 @@ Une fois le nœud défini, l’Événement (ou la Borne) est entouré d’un tra
 
 ---
 
-← [7 Modèle : la scène des Phases](FR-7-Modèle-la-scène-des-Phases) | [Manuel utilisateur](FR-Accueil) | [9 Affichage multiple des dates calibrées individuellement](FR-9-Affichage-multiple-des-dates-calibrées-individuellement) →
+← [7 Modèle : la scène des Phases](7-fr-Modèle-la-scène-des-Phases) | [Manuel utilisateur](Accueil) | [9 Affichage multiple des dates calibrées individuellement](9-fr-Affichage-multiple-des-dates-calibrées-individuellement) →

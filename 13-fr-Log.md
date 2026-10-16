@@ -7,11 +7,11 @@ L’onglet **`MCMC Initialization`** donne la liste des valeurs initiales utilis
 L’onglet **`MCMC Adaptation`** affiche les valeurs des paramètres du MCMC à la fin de l’étape d’adaptation.  
 L’onglet **`Posterior Distrib. Stats`** regroupe tous les résultats statistiques de toutes les distributions a posteriori.
 
-Lors de l’enregistrement de tous les résultats en fichiers CSV (voir figure [95](FR-12-Résultats#fig-95)), ces quatre onglets sont enregistrés au format HTML. Cela permet de lire les résultats sans ouvrir ChronoModel.
+Lors de l’enregistrement de tous les résultats en fichiers CSV (voir figure [95](12-fr-Résultats#fig-95)), ces quatre onglets sont enregistrés au format HTML. Cela permet de lire les résultats sans ouvrir ChronoModel.
 
 ## 13.1 Description du modèle
 
-La première ligne rappelle la période d’étude du modèle. Chaque type d’élément a sa couleur : Données en noir, Événements en bleu, Bornes en rouge, Phases en orange et paramètres de courbe en vert. L’organisation est la suivante : la description de chaque Événement avec celle de chacune de ses Données ; la description de chaque Phase, avec le rappel du nom des Événements qu’elle contient ; la description des contraintes entre Phases, appelées « Succession ». Pour chaque Événement, la description rappelle l’échantillonneur MCMC utilisé (*Single-site block update ($t_i$, $\sigma_{t_i}$, $\delta_i$) with mixed proposal kernels for $t_i$ and $\sigma_{t_i}$*) et le paramètre de rétrécissement : fixe avec le modèle EDM1, échantillonné avec le modèle EDM2 (voir section [4.2.12](FR-4-Ouvrir-ChronoModel#4212-modèle-dévénement)).
+La première ligne rappelle la période d’étude du modèle. Chaque type d’élément a sa couleur : Données en noir, Événements en bleu, Bornes en rouge, Phases en orange et paramètres de courbe en vert. L’organisation est la suivante : la description de chaque Événement avec celle de chacune de ses Données ; la description de chaque Phase, avec le rappel du nom des Événements qu’elle contient ; la description des contraintes entre Phases, appelées « Succession ». Pour chaque Événement, la description rappelle l’échantillonneur MCMC utilisé (*Single-site block update ($t_i$, $\sigma_{t_i}$, $\delta_i$) with mixed proposal kernels for $t_i$ and $\sigma_{t_i}$*) et le paramètre de rétrécissement : fixe avec le modèle EDM1, échantillonné avec le modèle EDM2 (voir section [4.2.12](4-fr-Ouvrir-ChronoModel#4212-modèle-dévénement)).
 
 <p align="center">
 <img src="images/Log_Descript.png" width="100%" alt="Log_Descript">
@@ -46,7 +46,7 @@ Après l’étape d’adaptation du MCMC, les valeurs de tous les paramètres so
 
 Cet onglet donne tous les résumés statistiques classiques pour chaque élément de votre modèle. Le format de date est défini dans `Application Settings` → `Time Scale`, et le seuil des régions HPD et des intervalles de crédibilité dans <img src="images/Button_Results.png" height="22" alt="Button_Results" align="absmiddle"> **`Density Options`** → `Confidence Level (%)`. Contrairement à l’onglet **`Model Description`**, tous les résultats sont recalculés si vous changez le seuil ou le format de date.
 
-L’en-tête donne le temps de calcul total et le temps d’acquisition de chaque chaîne, suivis d’une synthèse de la convergence du modèle (voir section [12.5.3](FR-12-Résultats#1253-diagnostics-de-convergence)) :
+L’en-tête donne le temps de calcul total et le temps d’acquisition de chaque chaîne, suivis d’une synthèse de la convergence du modèle (voir section [12.5.3](12-fr-Résultats#1253-diagnostics-de-convergence)) :
 
   - un verdict en couleur : *Satisfactory convergence* (convergence satisfaisante, vert), *Questionable convergence* (convergence douteuse, orange) avec ses raisons, ou *Not converged* (pas de convergence, rouge) ;
 
@@ -63,4 +63,4 @@ La liste commence par les résultats des Phases en orange, puis les contraintes 
 
 ---
 
-← [12 Résultats](FR-12-Résultats) | [Manuel utilisateur](FR-Accueil) | [14 Citer ChronoModel](FR-14-Citer-ChronoModel) →
+← [12 Résultats](12-fr-Résultats) | [Manuel utilisateur](Accueil) | [14 Citer ChronoModel](14-fr-Citer-ChronoModel) →

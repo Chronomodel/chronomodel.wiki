@@ -138,7 +138,7 @@ Ce compteur (`Model Icons Size`) permet de modifier la taille des icônes d’ou
 
 ### 4.2.5 Density Map Color Palette
 
-Cette liste définit la palette de couleurs utilisée pour dessiner les cartes de densité des courbes, voir section [12.2.3](FR-12-Résultats#1223-onglet-curves). Les palettes disponibles sont : Temperature (par défaut), Black & White high contrast, Greys, Pressure, Elevation, Blues, pH Scale, Magma, Inferno, Plasma, Viridis et Cividis. Les cinq dernières palettes sont perceptuellement uniformes ; Viridis et Cividis restent lisibles pour les personnes daltoniennes.
+Cette liste définit la palette de couleurs utilisée pour dessiner les cartes de densité des courbes, voir section [12.2.3](12-fr-Résultats#1223-onglet-curves). Les palettes disponibles sont : Temperature (par défaut), Black & White high contrast, Greys, Pressure, Elevation, Blues, pH Scale, Magma, Inferno, Plasma, Viridis et Cividis. Les cinq dernières palettes sont perceptuellement uniformes ; Viridis et Cividis restent lisibles pour les personnes daltoniennes.
 
 ### 4.2.6 Sauvegarde automatique
 
@@ -198,7 +198,7 @@ Le réglage `Event Model` définit le modèle statistique utilisé pour les date
 
   - `EDM1 (Old Version)` : le paramètre de rétrécissement de chaque Événement est fixé à la moyenne harmonique des variances de ses Données. C’est le modèle de ChronoModel version 3.
 
-  - `EDM2 (Last Version)` : le paramètre de rétrécissement de chaque Événement est échantillonné par MCMC (marche aléatoire gaussienne adaptative). Sa distribution a posteriori est visible dans la fenêtre des résultats avec `Shrinkage Param.` (voir section [12.2.1](FR-12-Résultats#1221-onglet-events)). C’est le modèle par défaut.
+  - `EDM2 (Last Version)` : le paramètre de rétrécissement de chaque Événement est échantillonné par MCMC (marche aléatoire gaussienne adaptative). Sa distribution a posteriori est visible dans la fenêtre des résultats avec `Shrinkage Param.` (voir section [12.2.1](12-fr-Résultats#1221-onglet-events)). C’est le modèle par défaut.
 
 Le modèle d’Événement est enregistré dans le fichier du projet. À l’ouverture d’un projet, c’est le modèle d’Événement du projet qui est appliqué (voir section [4.5](#45-ouvrir-un-projet-existant)).
 
@@ -303,7 +303,7 @@ La version 4 introduit un nouveau modèle d’Événement, EDM2, dans lequel le 
 
 Dans les deux cas, cliquez sur `OK` pour ouvrir le projet. Pour utiliser l’autre modèle, changez l’`Event Model` dans les `Application Settings` (voir section [4.2.12](#4212-modèle-dévénement)) : le projet est alors marqué comme modifié, et le nouveau modèle sera enregistré avec lui lors de la prochaine sauvegarde. Relancez ensuite le calcul pour obtenir des résultats calculés avec le modèle choisi.
 
-Notez également que les échantillonneurs MCMC des Événements et des Données définis dans les anciens projets sont remplacés par ceux de la version 4 (voir section [10](FR-10-MCMC)).
+Notez également que les échantillonneurs MCMC des Événements et des Données définis dans les anciens projets sont remplacés par ceux de la version 4 (voir section [10](10-fr-MCMC)).
 
 ## 4.6 Modifier la période d’étude
 
@@ -327,4 +327,4 @@ Cochez alors la case et modifiez la valeur du champ `Resolution in years`. Une b
 
 ---
 
-← [3 Désinstallation](FR-3-Désinstallation) | [Manuel utilisateur](FR-Accueil) | [5 Modèle : la scène des Événements](FR-5-Modèle-la-scène-des-Événements) →
+← [3 Désinstallation](3-fr-Désinstallation) | [Manuel utilisateur](Accueil) | [5 Modèle : la scène des Événements](5-fr-Modèle-la-scène-des-Événements) →

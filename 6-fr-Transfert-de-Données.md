@@ -188,7 +188,7 @@ Une fois le fichier CSV chargé, les Données peuvent être ajoutées à un Év�
 
 En haut à droite de la fenêtre CSV, le bouton <img src="images/Button_Export_CSV.png" height="22" alt="Button_Export_CSV" align="absmiddle"> permet d’exporter les Données dans un fichier CSV.  
 Un clic exporte toutes les Données de tous les Événements (mais pas les Phases) dans un fichier CSV, au même format que pour l’import.  
-*Rappel : le séparateur de valeurs et le séparateur décimal se règlent dans la fenêtre `Application Settings` (section [4.2.8](FR-4-Ouvrir-ChronoModel#428-format-csv)).*
+*Rappel : le séparateur de valeurs et le séparateur décimal se règlent dans la fenêtre `Application Settings` (section [4.2.8](4-fr-Ouvrir-ChronoModel#428-format-csv)).*
 
 ### 6.1.2 Masquer le panneau d’import des Données
 
@@ -289,11 +289,11 @@ Remarque : lorsque vous sélectionnez des Événements appartenant à des Phases
 ## 6.10 Exporter l’image de la scène des Événements
 
 Vous pouvez exporter l’image de la scène des Événements en cliquant sur le bouton <img src="images/Button_Save_Image.png" height="22" alt="Button_Save_Image" align="absmiddle"> et en l’enregistrant au format PNG, JPG, BMP ou SVG (*Scalable Vector Graphics*). Dans tous les cas, vous devez nommer l’image et choisir le dossier où l’enregistrer.  
-Rappel : dans les `Application Settings`, vous pouvez modifier `Image Export Pixel Ratio` et `Image Export Quality` (voir figure [13](FR-4-Ouvrir-ChronoModel#fig-13)).
+Rappel : dans les `Application Settings`, vous pouvez modifier `Image Export Pixel Ratio` et `Image Export Quality` (voir figure [13](4-fr-Ouvrir-ChronoModel#fig-13)).
 
 ## 6.11 Options avancées
 
-Dans la fenêtre de chaque Donnée, la case `Advanced` donne accès aux options avancées. Depuis la version 4, la méthode MCMC utilisée pour échantillonner la date calibrée n’est plus choisie par l’utilisateur : seul le *wiggle matching* peut être défini (voir [Lanos et Philippe (2017)](FR-Références#lanos2017); [Lanos et Philippe (2018)](FR-Références#lanos2018) pour le détail des modèles).
+Dans la fenêtre de chaque Donnée, la case `Advanced` donne accès aux options avancées. Depuis la version 4, la méthode MCMC utilisée pour échantillonner la date calibrée n’est plus choisie par l’utilisateur : seul le *wiggle matching* peut être défini (voir [Lanos et Philippe (2017)](Références#lanos2017); [Lanos et Philippe (2018)](Références#lanos2018) pour le détail des modèles).
 
 Une fois la mesure validée, ses caractéristiques apparaissent dans l’onglet des propriétés, comme le montre la figure [55](#fig-55) ; vous pouvez les modifier en double-cliquant sur son nom dans la liste des mesures.
 
@@ -304,7 +304,7 @@ Une fois la mesure validée, ses caractéristiques apparaissent dans l’onglet 
 
 ### 6.11.1 Wiggle Matching
 
-La plupart des dates peuvent être décalées par un *wiggle matching*, sauf les dates AM et TL/OSL. Le décalage peut être nul (*None*), fixe (*Fixed*), compris dans un intervalle de valeurs (*Range*) ou suivre une loi gaussienne définie par sa moyenne et son écart-type (*Gaussian*). Par défaut, il n’y a pas de *wiggle matching*. Le signe du décalage est « + » si la date est plus ancienne que l’Événement ou égale à celui-ci, et « - » si elle est plus récente ou égale. La distribution a posteriori des dates décalées est visible dans la fenêtre des résultats (voir section [12.2.1](FR-12-Résultats#1221-onglet-events)).
+La plupart des dates peuvent être décalées par un *wiggle matching*, sauf les dates AM et TL/OSL. Le décalage peut être nul (*None*), fixe (*Fixed*), compris dans un intervalle de valeurs (*Range*) ou suivre une loi gaussienne définie par sa moyenne et son écart-type (*Gaussian*). Par défaut, il n’y a pas de *wiggle matching*. Le signe du décalage est « + » si la date est plus ancienne que l’Événement ou égale à celui-ci, et « - » si elle est plus récente ou égale. La distribution a posteriori des dates décalées est visible dans la fenêtre des résultats (voir section [12.2.1](12-fr-Résultats#1221-onglet-events)).
 
 ## 6.12 Combiner des dates
 
@@ -323,4 +323,4 @@ Remarque : pour les datations qui nécessitent une calibration, les dates doiven
 
 ---
 
-← [5 Modèle : la scène des Événements](FR-5-Modèle-la-scène-des-Événements) | [Manuel utilisateur](FR-Accueil) | [7 Modèle : la scène des Phases](FR-7-Modèle-la-scène-des-Phases) →
+← [5 Modèle : la scène des Événements](5-fr-Modèle-la-scène-des-Événements) | [Manuel utilisateur](Accueil) | [7 Modèle : la scène des Phases](7-fr-Modèle-la-scène-des-Phases) →

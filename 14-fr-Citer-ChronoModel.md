@@ -28,4 +28,4 @@ Lanos Ph. and Dufresne Ph. (2026). ChronoModel version 4: User manual. Available
 
 ---
 
-← [13 Log](FR-13-Log) | [Manuel utilisateur](FR-Accueil) | [Références](FR-Références) →
+← [13 Log](13-fr-Log) | [Manuel utilisateur](Accueil) | [Références](Références) →

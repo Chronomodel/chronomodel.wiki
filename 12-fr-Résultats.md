@@ -54,7 +54,7 @@ Avec l’onglet **`Events`**, des boutons permettent de choisir le paramètre af
 
   - `Std ti` : les écarts-types individuels $\sigma_{t_i}$ de toutes les dates de l’Événement ;
 
-  - `Shrinkage Param.` : le paramètre de rétrécissement de l’Événement. Avec le modèle EDM2 (voir section [4.2.12](FR-4-Ouvrir-ChronoModel#4212-modèle-dévénement)), il est échantillonné et sa distribution a posteriori est affichée ; avec le modèle EDM1, il est fixe ;
+  - `Shrinkage Param.` : le paramètre de rétrécissement de l’Événement. Avec le modèle EDM2 (voir section [4.2.12](4-fr-Ouvrir-ChronoModel#4212-modèle-dévénement)), il est échantillonné et sa distribution a posteriori est affichée ; avec le modèle EDM1, il est fixe ;
 
   - `Std gi` : en mode courbe uniquement, l’écart-type de la courbe à l’Événement.
 
@@ -101,7 +101,7 @@ Quatre boutons correspondent à quatre calculs différents :
 
   - `Begin-End` affiche les distributions du début et de la fin de la Phase sur le même axe.
 
-  - `Tempo` donne le nombre moyen de dates d’Événements antérieures à un instant donné (voir [Dye (2016)](FR-Références#dye2016)) et/ou l’enveloppe d’erreur `Error (Clopper-Pearson)`, un intervalle binomial de Clopper-Pearson au niveau fixé par `Confidence Level (%)`. Seul le type de graphique **`Posterior Distrib.`** est disponible.
+  - `Tempo` donne le nombre moyen de dates d’Événements antérieures à un instant donné (voir [Dye (2016)](Références#dye2016)) et/ou l’enveloppe d’erreur `Error (Clopper-Pearson)`, un intervalle binomial de Clopper-Pearson au niveau fixé par `Confidence Level (%)`. Seul le type de graphique **`Posterior Distrib.`** est disponible.
     
     <p align="center">
 <img src="images/Tempo-Tempo.png" width="100%" alt="Tempo-Tempo">
@@ -197,7 +197,7 @@ Si vous affichez la `Posterior Distrib.` d’une `Event Date`, un bouton `Study 
 Si vous affichez la `Posterior Distrib.` de `Std ti`, le bouton `Fit Display` ajuste l’axe pour afficher la courbe de façon « optimale ».  
 Les deux cases de part et d’autre de l’intitulé `Time Scale` permettent de fixer vous-même le début et la fin de l’axe.  
 À côté de l’intitulé `Time`, un curseur et un compteur règlent le zoom sur l’axe.  
-Les deux cases suivantes, `Major Interval` et `Minor Interval Count`, s’utilisent comme dans la fenêtre de calibration (voir section [5.6](FR-5-Modèle-la-scène-des-Événements#56-calibration-individuelle)).
+Les deux cases suivantes, `Major Interval` et `Minor Interval Count`, s’utilisent comme dans la fenêtre de calibration (voir section [5.6](5-fr-Modèle-la-scène-des-Événements#56-calibration-individuelle)).
 
 En mode courbe, un champ permet de modifier l’échelle des ordonnées de la ou des courbes : par exemple, pour une courbe univariée X, le cadre `X Scale` et le bouton `Optimal X Display`, qui ajuste l’échelle à la courbe. Pour la dérivée et l’accélération de la courbe, l’intitulé devient `Var. X Scale` et `Acc. X Scale`.
 
@@ -267,7 +267,7 @@ Le cadre comporte deux boutons (voir figure [95](#fig-95)) ou quatre boutons (vo
 
 Avec deux boutons (figure [95](#fig-95)) :
 
-  - <img src="images/Button_Save_Image.png" height="22" alt="Button_Save_Image" align="absmiddle"> enregistre tous les graphiques de la page courante. Une boîte de dialogue demande le nom du nouveau fichier image ; voir la section [4.2.9](FR-4-Ouvrir-ChronoModel#429-qualité-des-images) pour régler le format d’export.
+  - <img src="images/Button_Save_Image.png" height="22" alt="Button_Save_Image" align="absmiddle"> enregistre tous les graphiques de la page courante. Une boîte de dialogue demande le nom du nouveau fichier image ; voir la section [4.2.9](4-fr-Ouvrir-ChronoModel#429-qualité-des-images) pour régler le format d’export.
 
   - <img src="images/Button_Results_CSV.png" height="22" alt="Button_Results_CSV" align="absmiddle"> enregistre tous les résultats dans des fichiers CSV. Une boîte de dialogue demande le nom du dossier où enregistrer les fichiers. Dans ce dossier, ChronoModel enregistre :
     
@@ -301,7 +301,7 @@ Avec deux boutons (figure [95](#fig-95)) :
     
       - `Curve_X_Splines.csv`, les paramètres des splines.
     
-    Pour choisir le format CSV, voir la section [4.2.8](FR-4-Ouvrir-ChronoModel#428-format-csv).
+    Pour choisir le format CSV, voir la section [4.2.8](4-fr-Ouvrir-ChronoModel#428-format-csv).
 
 Lorsque vous cliquez sur un graphique, un voile portant l’indication « Selected » apparaît : le graphique est sélectionné. Vous pouvez sélectionner plusieurs graphiques d’une même page.
 
@@ -333,7 +333,7 @@ Dans ChronoModel, les résultats du MCMC sont affichés sous forme de densités 
 
 Les densités a posteriori sont estimées par FFT, avec des réglages accessibles dans **`Distrib. Options`** → `Density Options` (voir section [12.3.2](#1232-onglet-distrib-options)).
 
-  - Pour les Données : pour un résultat de Donnée, la densité obtenue est tracée de la même couleur que l’Événement parent. Sous la courbe, l’aplat de couleur est limité à la région HPD. Si vous avez coché `Unfold Data` → `Individual Calib. Dates`, la distribution de la calibration individuelle sans contrainte du modèle (voir section [5.6](FR-5-Modèle-la-scène-des-Événements#56-calibration-individuelle)) est tracée en gris.  
+  - Pour les Données : pour un résultat de Donnée, la densité obtenue est tracée de la même couleur que l’Événement parent. Sous la courbe, l’aplat de couleur est limité à la région HPD. Si vous avez coché `Unfold Data` → `Individual Calib. Dates`, la distribution de la calibration individuelle sans contrainte du modèle (voir section [5.6](5-fr-Modèle-la-scène-des-Événements#56-calibration-individuelle)) est tracée en gris.  
     Si vous avez coché `Unfold Data` → `Post. Dates Wiggle` (voir figures [82](#fig-82) et [84](#fig-84)), la distribution a posteriori de la date décalée par le *wiggle* est tracée ; avec `Unfold Data` → `Calib. Dates Wiggle`, c’est la calibration individuelle de la date décalée.  
     Si vous avez coché **`Density Options`** → `Show Confidence Bar` (voir section [12.3.2](#1232-onglet-distrib-options)), l’intervalle de crédibilité est représenté par une barre horizontale au-dessus des courbes.  
     <p align="center">
@@ -369,13 +369,13 @@ Ce résumé comprend : le MAP (mode a posteriori), la moyenne, l’écart-type, 
 
 ### 12.5.3 Diagnostics de convergence
 
-Pour chaque paramètre, ChronoModel calcule le facteur de réduction d’échelle potentielle $\hat{R}$ ([Gelman et Rubin, 1992](FR-Références#gelman1992)), dans sa version *split* normalisée par les rangs, ainsi que les tailles d’échantillon effectives (ESS) *bulk* et *tail*, selon [Vehtari et al. (2021)](FR-Références#vehtari2021), à partir de toutes les chaînes. Les valeurs sont affichées en couleur dans les statistiques :
+Pour chaque paramètre, ChronoModel calcule le facteur de réduction d’échelle potentielle $\hat{R}$ ([Gelman et Rubin, 1992](Références#gelman1992)), dans sa version *split* normalisée par les rangs, ainsi que les tailles d’échantillon effectives (ESS) *bulk* et *tail*, selon [Vehtari et al. (2021)](Références#vehtari2021), à partir de toutes les chaînes. Les valeurs sont affichées en couleur dans les statistiques :
 
   - $\hat{R} < 1{,}01$ : convergence satisfaisante (vert) ; $1{,}01 \le \hat{R} < 1{,}05$ : convergence insuffisante (orange) ; $\hat{R} \ge 1{,}05$ : pas de convergence (rouge). Un $\hat{R}$ infini signifie que les chaînes sont bloquées. $\hat{R}$ ne peut pas être calculé avec une seule chaîne.
 
   - ESS $\ge 500 \times$ (nombre de chaînes) : satisfaisant (vert) ; ESS $< 100 \times$ (nombre de chaînes) : trop faible (rouge) ; orange entre les deux.
 
-Lorsque les trois valeurs sont satisfaisantes, elles sont résumées sur une seule ligne verte. Une synthèse de la convergence de l’ensemble du modèle est donnée en tête de l’onglet **`Posterior Distrib. Stats`** du Log (voir section [13.4](FR-13-Log#134-posterior-distrib-stats)). Si la convergence n’est pas satisfaisante, augmentez le nombre d’itérations ou vérifiez le modèle (contraintes, Données).
+Lorsque les trois valeurs sont satisfaisantes, elles sont résumées sur une seule ligne verte. Une synthèse de la convergence de l’ensemble du modèle est donnée en tête de l’onglet **`Posterior Distrib. Stats`** du Log (voir section [13.4](13-fr-Log#134-posterior-distrib-stats)). Si la convergence n’est pas satisfaisante, augmentez le nombre d’itérations ou vérifiez le modèle (contraintes, Données).
 
 ### 12.5.4 Trace (History Plot)
 
@@ -409,4 +409,4 @@ Les lignes rouges en pointillés sont les limites $\pm 1{,}96/\sqrt{n}$, où $n$
 
 ---
 
-← [11 Lancer le calcul](FR-11-Lancer-le-calcul) | [Manuel utilisateur](FR-Accueil) | [13 Log](FR-13-Log) →
+← [11 Lancer le calcul](11-fr-Lancer-le-calcul) | [Manuel utilisateur](Accueil) | [13 Log](13-fr-Log) →

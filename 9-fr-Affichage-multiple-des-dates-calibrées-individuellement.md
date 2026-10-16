@@ -21,7 +21,7 @@ Le bouton <img src="images/Button_Color.png" height="22" alt="Button_Color" alig
 
 Le bouton <img src="images/Button_Scatter.png" height="22" alt="Button_Scatter" align="absmiddle"> affiche le mode nuage de points.
 
-Le bouton <img src="images/Button_Silverman.png" height="22" alt="Button_Silverman" align="absmiddle"> calcule une spline selon la définition de [Green et Silverman (1994)](FR-Références#green_nonparametric_1994). Ce bouton n’apparaît qu’en mode courbe, c’est-à-dire lorsque `ChronoCurve` est différent de `None`.
+Le bouton <img src="images/Button_Silverman.png" height="22" alt="Button_Silverman" align="absmiddle"> calcule une spline selon la définition de [Green et Silverman (1994)](Références#green_nonparametric_1994). Ce bouton n’apparaît qu’en mode courbe, c’est-à-dire lorsque `ChronoCurve` est différent de `None`.
 
 Comme pour la calibration individuelle, vous pouvez modifier l’échelle des dates avec `Start` et `End`. L’intervalle principal `Maj. Int` est l’intervalle de la graduation principale de l’axe (*en années*) et `Min. Cnt` est le nombre de subdivisions (*un nombre*) de la graduation principale. Vous pouvez modifier le seuil des régions HPD. Tous les résultats statistiques sont calculés sur la période d’étude du modèle et convertis dans le format de date choisi dans les `Application Settings`.  
 Pour masquer le panneau, désélectionnez le bouton <img src="images/Button_MultiPlot.png" height="22" alt="Button_MultiPlot" align="absmiddle"> dans le panneau `Events Scene`, ou cliquez dans un espace vide de la scène des Événements.
@@ -58,7 +58,7 @@ La couleur des intervalles de dates est celle de leur Événement.
 
 ## 9.4 Régression par spline cubique
 
-Le bouton <img src="images/Button_Silverman.png" height="22" alt="Button_Silverman" align="absmiddle"> lance une régression par spline cubique selon la méthode décrite par [Green et Silverman (1994)](FR-Références#green_nonparametric_1994). Le coefficient de lissage peut être estimé par validation croisée ou fixé par l’utilisateur. L’utilisateur peut choisir de pondérer les points par leurs erreurs pour estimer la courbe ; sinon, tous les points ont le même poids. L’erreur sur la courbe est obtenue à partir de la variance résiduelle. Dans la boîte de dialogue `Cubic Spline Regression`, le lissage (`Smoothing`) peut être estimé par validation croisée (`Cross-Validation`) ou fixé (`Fixed`) ; dans ce dernier cas, sa valeur est donnée dans `Smoothing Value 10E`. La case `Measurement Err. weighting` utilise les erreurs des points comme poids. Le résultat rappelle la solution obtenue : *Spline Fitting* lorsque le lissage est nul (la courbe passe par les points), *Linear regression* lorsque le lissage est infini, *Forced Spline Fitting* lorsqu’un lissage nul est imposé par l’utilisateur, ou la valeur du lissage, *Smoothing = 10E…*.
+Le bouton <img src="images/Button_Silverman.png" height="22" alt="Button_Silverman" align="absmiddle"> lance une régression par spline cubique selon la méthode décrite par [Green et Silverman (1994)](Références#green_nonparametric_1994). Le coefficient de lissage peut être estimé par validation croisée ou fixé par l’utilisateur. L’utilisateur peut choisir de pondérer les points par leurs erreurs pour estimer la courbe ; sinon, tous les points ont le même poids. L’erreur sur la courbe est obtenue à partir de la variance résiduelle. Dans la boîte de dialogue `Cubic Spline Regression`, le lissage (`Smoothing`) peut être estimé par validation croisée (`Cross-Validation`) ou fixé (`Fixed`) ; dans ce dernier cas, sa valeur est donnée dans `Smoothing Value 10E`. La case `Measurement Err. weighting` utilise les erreurs des points comme poids. Le résultat rappelle la solution obtenue : *Spline Fitting* lorsque le lissage est nul (la courbe passe par les points), *Linear regression* lorsque le lissage est infini, *Forced Spline Fitting* lorsqu’un lissage nul est imposé par l’utilisateur, ou la valeur du lissage, *Smoothing = 10E…*.
 
 <p align="center">
 <img src="images/Green_param.png" width="70%" alt="Green_param">
@@ -114,4 +114,4 @@ Le bouton <img src="images/Button_ClipBoard.png" height="22" alt="Button_ClipBoa
 
 ---
 
-← [8 Construire une courbe](FR-8-Construire-une-courbe) | [Manuel utilisateur](FR-Accueil) | [10 MCMC](FR-10-MCMC) →
+← [8 Construire une courbe](8-fr-Construire-une-courbe) | [Manuel utilisateur](Accueil) | [10 MCMC](10-fr-MCMC) →

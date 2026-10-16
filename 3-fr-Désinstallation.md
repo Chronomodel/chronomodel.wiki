@@ -7,4 +7,4 @@ Dans le dossier contenant l’application ChronoModel, vous trouverez un program
 
 ---
 
-← [2 Installation](FR-2-Installation) | [Manuel utilisateur](FR-Accueil) | [4 Ouvrir ChronoModel](FR-4-Ouvrir-ChronoModel) →
+← [2 Installation](2-fr-Installation) | [Manuel utilisateur](Accueil) | [4 Ouvrir ChronoModel](4-fr-Ouvrir-ChronoModel) →
