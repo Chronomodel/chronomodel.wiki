@@ -74,7 +74,7 @@ A third part of the menu shows a tool for grouped actions only on 14C or F14C in
 
   - For each component of the curve (`X Axis Setting`…), you can define the min and max of the value scale (`X min`, `X max`) and the min and max of the scale of the derivative (`X Rate min`, `X Rate max`).
 
-  - For a univariate curve only, `Filter X Rate min` and `Filter X Rate max` filter the curves: only the MCMC iterations whose curve has a derivative (rate of change, in unit of X per year) within these bounds along the whole curve are kept, and the results (curves, densities, Event dates) are recomputed with these iterations. The default values $-\infty$ and $+\infty$ (*-inf*, *inf*) keep all the iterations.
+  - For a univariate curve only, `Filter X Rate min` and `Filter X Rate max` filter the curves: only the MCMC iterations whose curve has a derivative (rate of change, in unit of X per year) within these bounds along the whole curve are kept, and the results (curves, densities, Event dates) are recomputed with these iterations. The default values $`-\infty`$ and $`+\infty`$ (*-inf*, *inf*) keep all the iterations.
 
 <p align="center">
 <img src="images/Rescale_Curve.png" width="47%" alt="Rescale_Curve">

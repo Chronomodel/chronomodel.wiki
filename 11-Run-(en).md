@@ -17,7 +17,7 @@ To launch an MCMC process on your model, just click on the button <img src="imag
     
       - Initializing Curves…
     
-      - Initializing Event : $i$ / $N$, Event by Event
+      - Initializing Event : $`i`$ / $`N`$, Event by Event
     
       - Hybrid SMC initializing …, see section [11.1](#111-hybrid-smc-initialization-experimental).
 

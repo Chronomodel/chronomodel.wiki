@@ -50,9 +50,9 @@ Si votre modèle ne contient pas de Phase, seul l’onglet **`Events`** est acti
 
 Avec l’onglet **`Events`**, des boutons permettent de choisir le paramètre affiché :
 
-  - `Event Date` : les dates calendaires $\theta_{i}$ des Événements ;
+  - `Event Date` : les dates calendaires $`\theta_{i}`$ des Événements ;
 
-  - `Std ti` : les écarts-types individuels $\sigma_{t_i}$ de toutes les dates de l’Événement ;
+  - `Std ti` : les écarts-types individuels $`\sigma_{t_i}`$ de toutes les dates de l’Événement ;
 
   - `Shrinkage Param.` : le paramètre de rétrécissement de l’Événement. Avec le modèle EDM2 (voir section [4.2.12](4-Ouvrir-ChronoModel-(fr)#4212-modèle-dévénement)), il est échantillonné et sa distribution a posteriori est affichée ; avec le modèle EDM1, il est fixe ;
 
@@ -61,7 +61,7 @@ Avec l’onglet **`Events`**, des boutons permettent de choisir le paramètre af
 La case `Unfold Data` permet en outre d’afficher toutes les Données des Événements.  
 Avec le type de graphique `Posterior Distrib.` et cette case cochée, quatre cases supplémentaires permettent d’afficher pour les Données :
 
-  - `Post. Dates` : la distribution a posteriori des dates $t_i$ ;
+  - `Post. Dates` : la distribution a posteriori des dates $`t_i`$ ;
 
   - `Individual Calib. Dates` : la calibration individuelle, sans modélisation ;
 
@@ -108,13 +108,13 @@ Quatre boutons correspondent à quatre calculs différents :
 </p>
 <p align="center"><em><a name="fig-85"></a><b>Figure 85</b> : Exemple de tempo d’une Phase</em></p>
 
-  - `Activity` donne le nombre moyen de dates d’Événements par unité de temps et/ou l’enveloppe d’erreur `Error (Clopper-Pearson)`, un intervalle binomial de Clopper-Pearson. L’activité est calculée sur l’intervalle temporel de la Phase au niveau `Time Range Level (%)`, avec une fenêtre de largeur $h$ fixée par `Activity Bandwidth` (voir les `Activity Options`, section [12.3.2](#1232-onglet-distrib-options)). Si la case `Unif Theo` est cochée, l’activité théorique que l’on obtiendrait si les Événements provenaient d’un tirage aléatoire uniforme est tracée. Un score de significativité $S$, compris entre 0 et 1, est affiché en haut à droite :
+  - `Activity` donne le nombre moyen de dates d’Événements par unité de temps et/ou l’enveloppe d’erreur `Error (Clopper-Pearson)`, un intervalle binomial de Clopper-Pearson. L’activité est calculée sur l’intervalle temporel de la Phase au niveau `Time Range Level (%)`, avec une fenêtre de largeur $`h`$ fixée par `Activity Bandwidth` (voir les `Activity Options`, section [12.3.2](#1232-onglet-distrib-options)). Si la case `Unif Theo` est cochée, l’activité théorique que l’on obtiendrait si les Événements provenaient d’un tirage aléatoire uniforme est tracée. Un score de significativité $`S`$, compris entre 0 et 1, est affiché en haut à droite :
     
-    $$
+    ```math
     S = \frac{\ln\left(1 + \Delta t \sum_{k} d_k\right)}{\ln(n+1)}
-    $$
+    ```
     
-    où $d_k$ est la distance entre l’activité uniforme et l’enveloppe d’erreur à l’instant $t_k$ (nulle lorsque l’activité uniforme est à l’intérieur de l’enveloppe), $\Delta t$ le pas de la grille et $n$ le nombre d’Événements de la Phase. Plus le score est élevé, plus l’activité obtenue s’éloigne d’une activité produite par des Événements issus d’un phénomène aléatoire de densité uniforme, compte tenu de l’enveloppe d’erreur de l’activité.
+    où $`d_k`$ est la distance entre l’activité uniforme et l’enveloppe d’erreur à l’instant $`t_k`$ (nulle lorsque l’activité uniforme est à l’intérieur de l’enveloppe), $`\Delta t`$ le pas de la grille et $`n`$ le nombre d’Événements de la Phase. Plus le score est élevé, plus l’activité obtenue s’éloigne d’une activité produite par des Événements issus d’un phénomène aléatoire de densité uniforme, compte tenu de l’enveloppe d’erreur de l’activité.
     
     <p align="center">
 <img src="images/Tempo_Activity.png" width="100%" alt="Tempo_Activity">
@@ -237,7 +237,7 @@ Les densités a posteriori sont estimées par la méthode du noyau gaussien. La 
 
 La largeur de bande utilisée pour chaque densité est rappelée dans les statistiques (*Bandwidth used = …*).
 
-La partie `Activity Options` apparaît avec l’`Activity` des Phases (voir section [12.2.2](#1222-onglet-phases)). Le champ `Time Range Level (%)` fixe le niveau de l’intervalle temporel utilisé pour l’activité, et `Activity Bandwidth` fixe la largeur $h$ de la fenêtre utilisée pour compter les Événements.
+La partie `Activity Options` apparaît avec l’`Activity` des Phases (voir section [12.2.2](#1222-onglet-phases)). Le champ `Time Range Level (%)` fixe le niveau de l’intervalle temporel utilisé pour l’activité, et `Activity Bandwidth` fixe la largeur $`h`$ de la fenêtre utilisée pour compter les Événements.
 
 <p align="center">
 <img src="images/Results_Tab_Distrib.png" width="41%" alt="Results_Tab_Distrib">
@@ -369,11 +369,11 @@ Ce résumé comprend : le MAP (mode a posteriori), la moyenne, l’écart-type, 
 
 ### 12.5.3 Diagnostics de convergence
 
-Pour chaque paramètre, ChronoModel calcule le facteur de réduction d’échelle potentielle $\hat{R}$ ([Gelman et Rubin, 1992](Références#gelman1992)), dans sa version *split* normalisée par les rangs, ainsi que les tailles d’échantillon effectives (ESS) *bulk* et *tail*, selon [Vehtari et al. (2021)](Références#vehtari2021), à partir de toutes les chaînes. Les valeurs sont affichées en couleur dans les statistiques :
+Pour chaque paramètre, ChronoModel calcule le facteur de réduction d’échelle potentielle $`\hat{R}`$ ([Gelman et Rubin, 1992](Références#gelman1992)), dans sa version *split* normalisée par les rangs, ainsi que les tailles d’échantillon effectives (ESS) *bulk* et *tail*, selon [Vehtari et al. (2021)](Références#vehtari2021), à partir de toutes les chaînes. Les valeurs sont affichées en couleur dans les statistiques :
 
-  - $\hat{R} < 1{,}01$ : convergence satisfaisante (vert) ; $1{,}01 \le \hat{R} < 1{,}05$ : convergence insuffisante (orange) ; $\hat{R} \ge 1{,}05$ : pas de convergence (rouge). Un $\hat{R}$ infini signifie que les chaînes sont bloquées. $\hat{R}$ ne peut pas être calculé avec une seule chaîne.
+  - $`\hat{R} < 1{,}01`$ : convergence satisfaisante (vert) ; $`1{,}01 \le \hat{R} < 1{,}05`$ : convergence insuffisante (orange) ; $`\hat{R} \ge 1{,}05`$ : pas de convergence (rouge). Un $`\hat{R}`$ infini signifie que les chaînes sont bloquées. $`\hat{R}`$ ne peut pas être calculé avec une seule chaîne.
 
-  - ESS $\ge 500 \times$ (nombre de chaînes) : satisfaisant (vert) ; ESS $< 100 \times$ (nombre de chaînes) : trop faible (rouge) ; orange entre les deux.
+  - ESS $`\ge 500 \times`$ (nombre de chaînes) : satisfaisant (vert) ; ESS $`< 100 \times`$ (nombre de chaînes) : trop faible (rouge) ; orange entre les deux.
 
 Lorsque les trois valeurs sont satisfaisantes, elles sont résumées sur une seule ligne verte. Une synthèse de la convergence de l’ensemble du modèle est donnée en tête de l’onglet **`Posterior Distrib. Stats`** du Log (voir section [13.4](13-Log-(fr)#134-posterior-distrib-stats)). Si la convergence n’est pas satisfaisante, augmentez le nombre d’itérations ou vérifiez le modèle (contraintes, Données).
 
@@ -390,7 +390,7 @@ Les lignes vertes correspondent aux quartiles Q1 et Q3 et la ligne rouge à Q2. 
 
 ### 12.5.5 Taux d’acceptation
 
-Le taux d’acceptation n’est disponible que pour les Données et les Événements (et leur paramètre de rétrécissement). La valeur cible du taux d’acceptation est représentée par une ligne rouge en tirets : 44 % pour les Événements et 35 % pour les $t_i$ et $\sigma_{t_i}$ des Données.
+Le taux d’acceptation n’est disponible que pour les Données et les Événements (et leur paramètre de rétrécissement). La valeur cible du taux d’acceptation est représentée par une ligne rouge en tirets : 44 % pour les Événements et 35 % pour les $`t_i`$ et $`\sigma_{t_i}`$ des Données.
 
 <p align="center">
 <img src="images/Results_Acceptance.png" width="100%" alt="Results_Acceptance">
@@ -400,7 +400,7 @@ Le taux d’acceptation n’est disponible que pour les Données et les Événem
 ### 12.5.6 Autocorrélation
 
 L’axe des abscisses donne le décalage (*lag*), de 0 à 40 itérations (après sous-échantillonnage).  
-Les lignes rouges en pointillés sont les limites $\pm 1{,}96/\sqrt{n}$, où $n$ est le nombre d’itérations acquises de la chaîne. Ces limites viennent du comportement de l’autocorrélation d’une suite de valeurs indépendantes (bruit blanc) : pour une telle suite, l’autocorrélation estimée $\hat{\rho}_k$ à tout décalage $k \ge 1$ suit approximativement une loi normale de moyenne 0 et de variance $1/n$, soit un écart-type de $1/\sqrt{n}$. Comme 95 % d’une loi normale se trouve à moins de $1{,}96$ écart-type de la moyenne, la bande $\pm 1{,}96/\sqrt{n}$ est l’intervalle de confiance à 95 % d’une autocorrélation nulle : une valeur à l’intérieur de la bande n’est pas significativement différente de 0. L’autocorrélation doit rapidement entrer dans cette bande, idéalement dès le premier décalage : les valeurs échantillonnées sont alors presque indépendantes.
+Les lignes rouges en pointillés sont les limites $`\pm 1{,}96/\sqrt{n}`$, où $`n`$ est le nombre d’itérations acquises de la chaîne. Ces limites viennent du comportement de l’autocorrélation d’une suite de valeurs indépendantes (bruit blanc) : pour une telle suite, l’autocorrélation estimée $`\hat{\rho}_k`$ à tout décalage $`k \ge 1`$ suit approximativement une loi normale de moyenne 0 et de variance $`1/n`$, soit un écart-type de $`1/\sqrt{n}`$. Comme 95 % d’une loi normale se trouve à moins de $`1{,}96`$ écart-type de la moyenne, la bande $`\pm 1{,}96/\sqrt{n}`$ est l’intervalle de confiance à 95 % d’une autocorrélation nulle : une valeur à l’intérieur de la bande n’est pas significativement différente de 0. L’autocorrélation doit rapidement entrer dans cette bande, idéalement dès le premier décalage : les valeurs échantillonnées sont alors presque indépendantes.
 
 <p align="center">
 <img src="images/Results_Autocorrelation.png" width="100%" alt="Results_Autocorrelation">

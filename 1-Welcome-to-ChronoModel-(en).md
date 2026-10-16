@@ -12,7 +12,7 @@ The main changes of version 4 are:
 
   - an optional annealing step during the acquisition (see section [10](10-MCMC-(en)));
 
-  - convergence diagnostics $\hat{R}$ and ESS (see section [12.5.3](12-Results-(en)#1253-convergence-diagnostics));
+  - convergence diagnostics $`\hat{R}`$ and ESS (see section [12.5.3](12-Results-(en)#1253-convergence-diagnostics));
 
   - a new kernel bandwidth selection for the posterior densities, and a redesigned Results panel.
 

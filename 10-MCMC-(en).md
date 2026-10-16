@@ -40,13 +40,13 @@ Each MCMC chain is different from the others because it uses a different seed. B
 
 To help the chains escape from local modes, ChronoModel can periodically apply a simulated annealing (tempering) step during the acquisition. The `4 - ANNEALING` box contains three parameters:
 
-  - `Init. Temp.`: sets the initial temperature of the annealing step, i.e. the highest one; the temperature then decreases progressively back to the normal sampling ($T = 1$). This value is used as an exponent: the initial temperature is $T_{init} = 2^{\textrm{Init. Temp.}}$, i.e. $2^{10} = 1024$ with the default value.
+  - `Init. Temp.`: sets the initial temperature of the annealing step, i.e. the highest one; the temperature then decreases progressively back to the normal sampling ($`T = 1`$). This value is used as an exponent: the initial temperature is $`T_{init} = 2^{\textrm{Init. Temp.}}`$, i.e. $`2^{10} = 1024`$ with the default value.
 
   - `Recurrence`: number of acquisition iterations between two annealing steps. Set it to 0 to disable the annealing.
 
   - `Dwell`: number of relaxation iterations performed at the lowest temperature.
 
-Every `Recurrence` iterations of the acquisition, all the Events that are not fixed are re-sampled with their likelihood tempered by a decreasing sequence of temperatures $T = 2^{e}$, with $e$ going from `Init. Temp.` down to $0$. At each level $e$, $\lceil \textrm{Dwell} / (1+e) \rceil$ iterations are performed, so that the chain spends more time at low temperatures. Then, the standard sampling resumes at $T = 1$.
+Every `Recurrence` iterations of the acquisition, all the Events that are not fixed are re-sampled with their likelihood tempered by a decreasing sequence of temperatures $`T = 2^{e}`$, with $`e`$ going from `Init. Temp.` down to $`0`$. At each level $`e`$, $`\lceil \textrm{Dwell} / (1+e) \rceil`$ iterations are performed, so that the chain spends more time at low temperatures. Then, the standard sampling resumes at $`T = 1`$.
 
 ---
 

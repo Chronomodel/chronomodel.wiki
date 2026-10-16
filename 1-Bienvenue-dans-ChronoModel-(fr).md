@@ -12,7 +12,7 @@ Les principales nouveautés de la version 4 sont :
 
   - une étape de recuit simulé optionnelle pendant l’acquisition (voir section [10](10-MCMC-(fr))) ;
 
-  - des diagnostics de convergence $\hat{R}$ et ESS (voir section [12.5.3](12-Résultats-(fr)#1253-diagnostics-de-convergence)) ;
+  - des diagnostics de convergence $`\hat{R}`$ et ESS (voir section [12.5.3](12-Résultats-(fr)#1253-diagnostics-de-convergence)) ;
 
   - un nouveau choix de la largeur de bande du noyau pour les densités a posteriori, et un panneau de résultats repensé.
 

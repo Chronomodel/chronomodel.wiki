@@ -50,9 +50,9 @@ If there is no Phase in your model, only one tab with **`Events`** is enabled.
 
 When you click on the **`Events`** tab, radio buttons select the parameter displayed:
 
-  - `Event Date`: the calendar dates $\theta_{i}$ of the Events;
+  - `Event Date`: the calendar dates $`\theta_{i}`$ of the Events;
 
-  - `Std ti`: the individual standard deviations $\sigma_{t_i}$ of all the dates of the Event;
+  - `Std ti`: the individual standard deviations $`\sigma_{t_i}`$ of all the dates of the Event;
 
   - `Shrinkage Param.`: the shrinkage parameter of the Event. With the EDM2 model (see section [4.2.12](4-Opening-ChronoModel-(en)#4212-event-model)), it is sampled and its posterior distribution is displayed; with the EDM1 model, it is fixed;
 
@@ -61,7 +61,7 @@ When you click on the **`Events`** tab, radio buttons select the parameter displ
 There is also a checkbox `Unfold Data` to display all the Data of the Events.  
 If you see the `Posterior Distrib.` type of curve and if this checkbox is ticked, four more checkboxes appear to show on the Data results:
 
-  - `Post. Dates`: the posterior distribution of the dates $t_i$;
+  - `Post. Dates`: the posterior distribution of the dates $`t_i`$;
 
   - `Individual Calib. Dates`: the individual calibration existing without modeling;
 
@@ -108,13 +108,13 @@ There are four radio buttons for four different computations.
 </p>
 <p align="center"><em><a name="fig-85"></a><b>Figure 85</b>: Example of Phase tempo plot</em></p>
 
-  - `Activity` gives the mean number of Event dates per time unit and/or the error envelope `Error (Clopper-Pearson)`, a binomial Clopper-Pearson interval. The activity is computed on the time range of the Phase at the level `Time Range Level (%)`, with a window of width $h$ set by `Activity Bandwidth` (see the `Activity Options` in section [12.3.2](#1232-distrib-options-tab)). If the `Unif Theo` box is checked, the theoretical activity that would be obtained if the Events came from a uniform random process is drawn. A significance score $S$, between 0 and 1, is displayed at the top right:
+  - `Activity` gives the mean number of Event dates per time unit and/or the error envelope `Error (Clopper-Pearson)`, a binomial Clopper-Pearson interval. The activity is computed on the time range of the Phase at the level `Time Range Level (%)`, with a window of width $`h`$ set by `Activity Bandwidth` (see the `Activity Options` in section [12.3.2](#1232-distrib-options-tab)). If the `Unif Theo` box is checked, the theoretical activity that would be obtained if the Events came from a uniform random process is drawn. A significance score $`S`$, between 0 and 1, is displayed at the top right:
     
-    $$
+    ```math
     S = \frac{\ln\left(1 + \Delta t \sum_{k} d_k\right)}{\ln(n+1)}
-    $$
+    ```
     
-    where $d_k$ is the distance between the uniform activity and the error envelope at time $t_k$ (zero when the uniform activity lies inside the envelope), $\Delta t$ the step of the grid and $n$ the number of Events in the Phase. The higher the score, the more the activity departs from an activity produced by Events coming from a uniform random process, taking into account the error envelope of the activity.
+    where $`d_k`$ is the distance between the uniform activity and the error envelope at time $`t_k`$ (zero when the uniform activity lies inside the envelope), $`\Delta t`$ the step of the grid and $`n`$ the number of Events in the Phase. The higher the score, the more the activity departs from an activity produced by Events coming from a uniform random process, taking into account the error envelope of the activity.
     
     <p align="center">
 <img src="images/Tempo_Activity.png" width="100%" alt="Tempo_Activity">
@@ -237,7 +237,7 @@ The posterior densities are estimated by a Gaussian kernel density estimation. T
 
 The bandwidth used for each density is recalled in the statistics (*Bandwidth used = …*).
 
-The `Activity Options` part appears with the `Activity` of the Phases (see section [12.2.2](#1222-phases-tab)). The `Time Range Level (%)` box sets the level of the time range used for the activity and the `Activity Bandwidth` sets the width $h$ of the window used to count the Events.
+The `Activity Options` part appears with the `Activity` of the Phases (see section [12.2.2](#1222-phases-tab)). The `Time Range Level (%)` box sets the level of the time range used for the activity and the `Activity Bandwidth` sets the width $`h`$ of the window used to count the Events.
 
 <p align="center">
 <img src="images/Results_Tab_Distrib.png" width="41%" alt="Results_Tab_Distrib">
@@ -369,11 +369,11 @@ This summary includes : MAP (posterior mode), Mean, Std Deviation, quartiles Q1,
 
 ### 12.5.3 Convergence diagnostics
 
-For each parameter, ChronoModel computes the potential scale reduction factor $\hat{R}$ ([Gelman and Rubin, 1992](References#gelman1992)), in its rank-normalized split version, and the bulk and tail effective sample sizes (ESS), following [Vehtari et al. (2021)](References#vehtari2021), using all the chains. The values are displayed in color in the statistics:
+For each parameter, ChronoModel computes the potential scale reduction factor $`\hat{R}`$ ([Gelman and Rubin, 1992](References#gelman1992)), in its rank-normalized split version, and the bulk and tail effective sample sizes (ESS), following [Vehtari et al. (2021)](References#vehtari2021), using all the chains. The values are displayed in color in the statistics:
 
-  - $\hat{R} < 1.01$: satisfactory convergence (green); $1.01 \le \hat{R} < 1.05$: insufficient convergence (orange); $\hat{R} \ge 1.05$: not converged (red). An infinite $\hat{R}$ means that the chains are stuck. $\hat{R}$ cannot be computed with only one chain.
+  - $`\hat{R} < 1.01`$: satisfactory convergence (green); $`1.01 \le \hat{R} < 1.05`$: insufficient convergence (orange); $`\hat{R} \ge 1.05`$: not converged (red). An infinite $`\hat{R}`$ means that the chains are stuck. $`\hat{R}`$ cannot be computed with only one chain.
 
-  - ESS $\ge 500 \times$ (number of chains): satisfactory (green); ESS $< 100 \times$ (number of chains): too low (red); orange in between.
+  - ESS $`\ge 500 \times`$ (number of chains): satisfactory (green); ESS $`< 100 \times`$ (number of chains): too low (red); orange in between.
 
 When the three values are satisfactory, they are summarized on a single green line. A global summary of the convergence of the whole model is given at the top of the **`Posterior Distrib. Stats`** tab of the Log (see section [13.4](13-Log-(en)#134-posterior-distrib-stats)). If the convergence is not satisfactory, increase the number of iterations, or check the model (constraints, Data).
 
@@ -390,7 +390,7 @@ The green lines are the values of the quartiles Q1 and Q3 and the red line is th
 
 ### 12.5.5 Acceptance rate
 
-The acceptance rate is available only for Data and for Events (and their shrinkage parameter). The target value of the acceptance rate is represented by a red dashed line: 44% for the Events and 35% for the $t_i$ and $\sigma_{t_i}$ of the Data.
+The acceptance rate is available only for Data and for Events (and their shrinkage parameter). The target value of the acceptance rate is represented by a red dashed line: 44% for the Events and 35% for the $`t_i`$ and $`\sigma_{t_i}`$ of the Data.
 
 <p align="center">
 <img src="images/Results_Acceptance.png" width="100%" alt="Results_Acceptance">
@@ -400,7 +400,7 @@ The acceptance rate is available only for Data and for Events (and their shrinka
 ### 12.5.6 Autocorrelation
 
 The X axis gives the lag, from 0 to 40 iterations (after thinning).  
-The red dotted lines are the limits $\pm 1.96/\sqrt{n}$, where $n$ is the number of acquired iterations of the chain. These limits come from the behaviour of the autocorrelation of a sequence of independent values (white noise): for such a sequence, the estimated autocorrelation $\hat{\rho}_k$ at any lag $k \ge 1$ approximately follows a normal distribution with mean 0 and variance $1/n$, i.e. a standard deviation of $1/\sqrt{n}$. Since 95% of a normal distribution lies within $\pm 1.96$ standard deviations, the band $\pm 1.96/\sqrt{n}$ is the 95% confidence interval of an autocorrelation equal to zero: a value inside the band is not significantly different from 0. The autocorrelation must quickly fall between these limits, the best would be from the 1st lag: the sampled values are then nearly independent.
+The red dotted lines are the limits $`\pm 1.96/\sqrt{n}`$, where $`n`$ is the number of acquired iterations of the chain. These limits come from the behaviour of the autocorrelation of a sequence of independent values (white noise): for such a sequence, the estimated autocorrelation $`\hat{\rho}_k`$ at any lag $`k \ge 1`$ approximately follows a normal distribution with mean 0 and variance $`1/n`$, i.e. a standard deviation of $`1/\sqrt{n}`$. Since 95% of a normal distribution lies within $`\pm 1.96`$ standard deviations, the band $`\pm 1.96/\sqrt{n}`$ is the 95% confidence interval of an autocorrelation equal to zero: a value inside the band is not significantly different from 0. The autocorrelation must quickly fall between these limits, the best would be from the 1st lag: the sampled values are then nearly independent.
 
 <p align="center">
 <img src="images/Results_Autocorrelation.png" width="100%" alt="Results_Autocorrelation">

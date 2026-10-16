@@ -40,13 +40,13 @@ Chaque chaîne MCMC diffère des autres parce qu’elle utilise une graine (*see
 
 Pour aider les chaînes à sortir des modes locaux, ChronoModel peut appliquer périodiquement une étape de recuit simulé (*tempering*) pendant l’acquisition. Le cadre `4 - ANNEALING` contient trois paramètres :
 
-  - `Init. Temp.` : fixe la température initiale de l’étape de recuit, c’est-à-dire la plus élevée ; la température décroît ensuite progressivement jusqu’au retour à l’échantillonnage normal ($T = 1$). Cette valeur est utilisée comme exposant : la température initiale est $T_{init} = 2^{\textrm{Init. Temp.}}$, soit $2^{10} = 1024$ avec la valeur par défaut.
+  - `Init. Temp.` : fixe la température initiale de l’étape de recuit, c’est-à-dire la plus élevée ; la température décroît ensuite progressivement jusqu’au retour à l’échantillonnage normal ($`T = 1`$). Cette valeur est utilisée comme exposant : la température initiale est $`T_{init} = 2^{\textrm{Init. Temp.}}`$, soit $`2^{10} = 1024`$ avec la valeur par défaut.
 
   - `Recurrence` : nombre d’itérations d’acquisition entre deux étapes de recuit. Une valeur de 0 désactive le recuit.
 
   - `Dwell` : nombre d’itérations de relaxation effectuées à la température la plus basse.
 
-Toutes les `Recurrence` itérations de l’acquisition, tous les Événements non fixés sont rééchantillonnés avec leur vraisemblance tempérée par une suite décroissante de températures $T = 2^{e}$, $e$ allant de `Init. Temp.` à $0$. À chaque niveau $e$, $\lceil \textrm{Dwell} / (1+e) \rceil$ itérations sont effectuées, de sorte que la chaîne passe plus de temps aux basses températures. L’échantillonnage standard reprend ensuite à $T = 1$.
+Toutes les `Recurrence` itérations de l’acquisition, tous les Événements non fixés sont rééchantillonnés avec leur vraisemblance tempérée par une suite décroissante de températures $`T = 2^{e}`$, $`e`$ allant de `Init. Temp.` à $`0`$. À chaque niveau $`e`$, $`\lceil \textrm{Dwell} / (1+e) \rceil`$ itérations sont effectuées, de sorte que la chaîne passe plus de temps aux basses températures. L’échantillonnage standard reprend ensuite à $`T = 1`$.
 
 ---
 

@@ -38,9 +38,9 @@ Description:
 **Cell 7**: a, **Cell 8** : b and **Cell 9** : c  
 where a, b and c refer to the calibration curve. Indeed, in this case, the equation of the calibration curve is the following one:
 
-$$
+```math
 g(t) = a*t^2 + b*t + c
-$$
+```
 
 The content of any following cells will be ignored (so these can be used for comments). **Cell 8** : Wiggle matching type if any : "fixed", "range" or "gaussian"  
 Any other word will be ignored by ChronoModel.  
@@ -110,7 +110,7 @@ Description:
 **Cell 3**: Method, "inclination", "declination" or "field" or "incl-decl" or "incl-field" or "incl-decl-field"  
 **Cell 4**: Inclination value  
 **Cell 5**: Declination value  
-**Cell 7**: $\alpha _{95}$, the degree of $\alpha _{95}$ associated with the inclination and declination value  
+**Cell 7**: $`\alpha _{95}`$, the degree of $`\alpha _{95}`$ associated with the inclination and declination value  
 **Cell 6**: Field value  
 **Cell 7**: Error (sd) the standard error associated with the field value  
 **Cell 8**: Integration iteration, the number of iterations to execute to calculate the ID or IF or IDF combination  

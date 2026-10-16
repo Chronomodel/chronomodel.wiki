@@ -11,7 +11,7 @@ If you remember when you saved all the results in CSV files (see figure [95](12-
 
 ## 13.1 Model description
 
-The first line recalls the study period set in the model. A color is defined by item type: Data in black, Events in blue, Bounds in red, Phases in orange and in green for curve parameters The main organization is: The description of each Event with the description of each of the Data included. The description of each Phase with a reminder of the name of the Event included. The description of the constraint between Phases named "Succession". For each Event, the description recalls the MCMC sampler used (*Single-site block update ($t_i$, $\sigma_{t_i}$, $\delta_i$) with mixed proposal kernels for $t_i$ and $\sigma_{t_i}$*) and the shrinkage parameter: fixed with the EDM1 model, sampled with the EDM2 model (see section [4.2.12](4-Opening-ChronoModel-(en)#4212-event-model)).
+The first line recalls the study period set in the model. A color is defined by item type: Data in black, Events in blue, Bounds in red, Phases in orange and in green for curve parameters The main organization is: The description of each Event with the description of each of the Data included. The description of each Phase with a reminder of the name of the Event included. The description of the constraint between Phases named "Succession". For each Event, the description recalls the MCMC sampler used (*Single-site block update ($`t_i`$, $`\sigma_{t_i}`$, $`\delta_i`$) with mixed proposal kernels for $`t_i`$ and $`\sigma_{t_i}`$*) and the shrinkage parameter: fixed with the EDM1 model, sampled with the EDM2 model (see section [4.2.12](4-Opening-ChronoModel-(en)#4212-event-model)).
 
 <p align="center">
 <img src="images/Log_Descript.png" width="100%" alt="Log_Descript">
@@ -50,7 +50,7 @@ The header gives the total elapsed time and the acquisition time of each chain, 
 
   - a colored verdict: *Satisfactory convergence* (green), *Questionable convergence* (orange) with the reasons, or *Not converged* (red);
 
-  - the maximum and mean values of $\hat{R}$, with the number and the percentage of variables above the threshold;
+  - the maximum and mean values of $`\hat{R}`$, with the number and the percentage of variables above the threshold;
 
   - the minimum and mean values of the ESS, with the number and the percentage of variables below the threshold.
 

@@ -55,7 +55,7 @@ En plus du type de calcul, la fenêtre `Curve Parameters` définit la façon don
 
   - `Event Date` : `Bayesian` (par défaut), les dates des Événements sont échantillonnées par MCMC en même temps que la courbe ; `Fixed`, les dates des Événements sont fixées à leur valeur initiale.
 
-  - `Smoothing` : `Bayesian` (par défaut), le paramètre de lissage de la spline est échantillonné par MCMC ; `Fixed`, sa valeur est donnée par `log 10 Smoothing Value` ; `Interpolation ($\lambda$=0)`, la courbe passe par les points.
+  - `Smoothing` : `Bayesian` (par défaut), le paramètre de lissage de la spline est échantillonné par MCMC ; `Fixed`, sa valeur est donnée par `log 10 Smoothing Value` ; `Interpolation ($`\lambda`$=0)`, la courbe passe par les points.
 
   - `Curve variance (Std gi)` : `Ind. Bayesian` (par défaut), une variance individuelle est échantillonnée pour chaque Événement ; `Global Bayesian`, une variance unique est échantillonnée pour tous les Événements ; `Global Fixed`, sa valeur est donnée par `Std gi = Global Value`.
 

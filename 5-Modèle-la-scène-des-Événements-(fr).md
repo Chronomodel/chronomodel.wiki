@@ -11,7 +11,7 @@ Après validation, l’Événement apparaît dans la scène des Événements (vo
 
 ## 5.2 Modifier un Événement
 
-Lorsque l’Événement est sélectionné dans la scène des Événements, c’est-à-dire entouré d’un contour rouge, ses propriétés sont affichées à droite de la fenêtre grâce au bouton <img src="images/Button_Properties.png" height="22" alt="Button_Properties" align="absmiddle"> situé dans le panneau de gauche. Vous pouvez y modifier le nom et la couleur de l’Événement. Depuis la version 4, l’échantillonneur MCMC des Événements n’est plus choisi par l’utilisateur : chaque Événement est mis à jour par une mise à jour par blocs site par site de $(t_i, \sigma_{t_i}, \delta_i)$, avec des noyaux de proposition mixtes pour $t_i$ et $\sigma_{t_i}$ (voir l’onglet **`Model Description`** du Log, section [13.1](13-Log-(fr)#131-description-du-modèle)). Le modèle statistique des Événements (EDM1 ou EDM2) se règle dans les `Application Settings` (voir section [4.2.12](4-Ouvrir-ChronoModel-(fr)#4212-modèle-dévénement)).
+Lorsque l’Événement est sélectionné dans la scène des Événements, c’est-à-dire entouré d’un contour rouge, ses propriétés sont affichées à droite de la fenêtre grâce au bouton <img src="images/Button_Properties.png" height="22" alt="Button_Properties" align="absmiddle"> situé dans le panneau de gauche. Vous pouvez y modifier le nom et la couleur de l’Événement. Depuis la version 4, l’échantillonneur MCMC des Événements n’est plus choisi par l’utilisateur : chaque Événement est mis à jour par une mise à jour par blocs site par site de $`(t_i, \sigma_{t_i}, \delta_i)`$, avec des noyaux de proposition mixtes pour $`t_i`$ et $`\sigma_{t_i}`$ (voir l’onglet **`Model Description`** du Log, section [13.1](13-Log-(fr)#131-description-du-modèle)). Le modèle statistique des Événements (EDM1 ou EDM2) se règle dans les `Application Settings` (voir section [4.2.12](4-Ouvrir-ChronoModel-(fr)#4212-modèle-dévénement)).
 
 <p align="center">
 <img src="images/CreationEvent_NewEvent_EventScene.png" width="100%" alt="CreationEvent_NewEvent_EventScene">
@@ -50,7 +50,7 @@ Attention : par défaut, ChronoModel lit un fichier CSV avec la virgule comme s�
 
 ### 5.3.1 Date radiocarbone (14C)
 
-Un clic sur <img src="images/Button_Plugin_14C.png" height="22" alt="Button_Plugin_14C" align="absmiddle"> ouvre la fenêtre du plugin radiocarbone (voir figure [27](#fig-27)). Dans cette fenêtre, vous pouvez saisir le nom de référence de la mesure, l’âge fourni par le laboratoire (`Age`), son erreur standard (`Error`), l’effet réservoir $\Delta R$ et son erreur standard $\Delta R \, Error$ (base de données : <http://calib.org/marine/>).
+Un clic sur <img src="images/Button_Plugin_14C.png" height="22" alt="Button_Plugin_14C" align="absmiddle"> ouvre la fenêtre du plugin radiocarbone (voir figure [27](#fig-27)). Dans cette fenêtre, vous pouvez saisir le nom de référence de la mesure, l’âge fourni par le laboratoire (`Age`), son erreur standard (`Error`), l’effet réservoir $`\Delta R`$ et son erreur standard $`\Delta R \, Error`$ (base de données : <http://calib.org/marine/>).
 
 <p align="center">
 <img src="images/selection_mesure_14CAdvanced.png" width="48%" alt="selection_mesure_14CAdvanced">
@@ -107,15 +107,15 @@ Cliquez sur <img src="images/Button_Plugin_AM.png" height="22" alt="Button_Plugi
 
   - Si vous choisissez `Inclination (I)` : saisissez sa valeur et la valeur de son `alpha 95`. L’erreur associée est alors calculée par
     
-    $$
+    ```math
     \dfrac{\alpha_{95}}{2.448}
-    $$
+    ```
 
   - Si vous choisissez `Declination (D)` : saisissez sa valeur, la valeur de l’inclinaison associée (`Inclination`) et la valeur de l’`alpha 95`. L’erreur sur la déclinaison est calculée par
     
-    $$
+    ```math
     \dfrac{\alpha_{95}}{\cos(Inclination)*2.448}
-    $$
+    ```
 
   - Si vous choisissez `Field (F)` : saisissez sa valeur et son erreur `Error F`.
 
@@ -157,11 +157,11 @@ Cliquez sur <img src="images/Button_Plugin_TLOSL.png" height="22" alt="Button_Pl
 
 La fonction de calibration associée est alors
 
-$$
+```math
 g(t) = t_0 - t
-$$
+```
 
-où $t_0$ est l’année de référence en BC/AD.
+où $`t_0`$ est l’année de référence en BC/AD.
 
 <p align="center">
 <img src="images/Create_Mesure_TLOSL.png" width="46%" alt="Create_Mesure_TLOSL.png">
@@ -174,12 +174,12 @@ Cliquez sur <img src="images/Button_Plugin_Gauss.png" height="22" alt="Button_Pl
 
 Pour une date gaussienne, la calibration suit une fonction quadratique :
 
-$$
+```math
 g(t) = a*t^2 + b*t + c
-$$
+```
 
-Si $a=c=0$ et $b=1$, alors $g(t)=t$, c’est-à-dire que la fonction de calibration est l’identité (pas de calibration), voir figure [35](#fig-35). C’est le choix par défaut, qui correspond à l’option `None`.  
-Vous pouvez aussi définir votre propre courbe de calibration avec l’option `Build your equation`. Les paramètres $a$, $b$ et $c$ peuvent alors être modifiés.  
+Si $`a=c=0`$ et $`b=1`$, alors $`g(t)=t`$, c’est-à-dire que la fonction de calibration est l’identité (pas de calibration), voir figure [35](#fig-35). C’est le choix par défaut, qui correspond à l’option `None`.  
+Vous pouvez aussi définir votre propre courbe de calibration avec l’option `Build your equation`. Les paramètres $`a`$, $`b`$ et $`c`$ peuvent alors être modifiés.  
 Depuis la version 1.5 de ChronoModel, une troisième option existe : vous pouvez charger un fichier CSV contenant une autre courbe de calibration (figure [34](#fig-34)). Pour cela, choisissez la dernière option, `Use custom curve file`, et choisissez un fichier dans la liste déroulante. Si votre fichier n’est pas encore présent dans ChronoModel, ajoutez-le (ou supprimez un autre fichier) depuis la fenêtre `Application Settings`. La figure [13](4-Ouvrir-ChronoModel-(fr)#fig-13) montre la fenêtre permettant d’ajouter une nouvelle courbe de référence.  
 <p align="center">
 <img src="images/Create_Mesure_Gauss.png" width="44%" alt="Create_Mesure_Gauss.png">

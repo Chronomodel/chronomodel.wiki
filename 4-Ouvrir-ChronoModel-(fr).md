@@ -74,7 +74,7 @@ Une troisième partie du menu propose un outil d’action groupée, uniquement p
 
   - Pour chaque composante de la courbe (`X Axis Setting`…), vous pouvez définir le minimum et le maximum de l’échelle des valeurs (`X min`, `X max`) ainsi que ceux de l’échelle de la dérivée (`X Rate min`, `X Rate max`).
 
-  - Pour une courbe univariée uniquement, `Filter X Rate min` et `Filter X Rate max` filtrent les courbes : seules les itérations MCMC dont la courbe a une dérivée (vitesse de variation, en unité de X par an) comprise entre ces bornes sur toute la courbe sont conservées, et les résultats (courbes, densités, dates des Événements) sont recalculés avec ces itérations. Les valeurs par défaut $-\infty$ et $+\infty$ (*-inf*, *inf*) conservent toutes les itérations.
+  - Pour une courbe univariée uniquement, `Filter X Rate min` et `Filter X Rate max` filtrent les courbes : seules les itérations MCMC dont la courbe a une dérivée (vitesse de variation, en unité de X par an) comprise entre ces bornes sur toute la courbe sont conservées, et les résultats (courbes, densités, dates des Événements) sont recalculés avec ces itérations. Les valeurs par défaut $`-\infty`$ et $`+\infty`$ (*-inf*, *inf*) conservent toutes les itérations.
 
 <p align="center">
 <img src="images/Rescale_Curve.png" width="47%" alt="Rescale_Curve">

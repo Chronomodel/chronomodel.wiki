@@ -38,9 +38,9 @@ Description :
 **Cellule 7** : a, **Cellule 8** : b et **Cellule 9** : c  
 où a, b et c définissent la courbe de calibration. Dans ce cas, l’équation de la courbe de calibration est la suivante :
 
-$$
+```math
 g(t) = a*t^2 + b*t + c
-$$
+```
 
 Le contenu des cellules suivantes est ignoré (elles peuvent servir de commentaires). **Cellule 8** : type de *wiggle matching* éventuel : « fixed », « range » ou « gaussian »  
 Tout autre mot est ignoré par ChronoModel.  
@@ -110,7 +110,7 @@ Description :
 **Cellule 3** : méthode : « inclination », « declination », « field », « incl-decl », « incl-field » ou « incl-decl-field »  
 **Cellule 4** : valeur de l’inclinaison  
 **Cellule 5** : valeur de la déclinaison  
-**Cellule 7** : $\alpha _{95}$, en degrés, associé à l’inclinaison et à la déclinaison  
+**Cellule 7** : $`\alpha _{95}`$, en degrés, associé à l’inclinaison et à la déclinaison  
 **Cellule 6** : valeur du champ  
 **Cellule 7** : erreur (sd), l’écart-type associé à la valeur du champ  
 **Cellule 8** : itérations d’intégration, le nombre d’itérations pour calculer la combinaison ID, IF ou IDF  

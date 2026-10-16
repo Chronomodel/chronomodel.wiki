@@ -55,7 +55,7 @@ Besides the type of process, the `Curve Parameters` window sets how the curve is
 
   - `Event Date`: `Bayesian` (default), the Event dates are sampled by MCMC together with the curve; `Fixed`, the Event dates are fixed on their initial value.
 
-  - `Smoothing`: `Bayesian` (default), the smoothing parameter of the spline is sampled by MCMC; `Fixed`, its value is given by `log 10 Smoothing Value`; `Interpolation ($\lambda$=0)`, the curve passes through the points.
+  - `Smoothing`: `Bayesian` (default), the smoothing parameter of the spline is sampled by MCMC; `Fixed`, its value is given by `log 10 Smoothing Value`; `Interpolation ($`\lambda`$=0)`, the curve passes through the points.
 
   - `Curve variance (Std gi)`: `Ind. Bayesian` (default), an individual variance is sampled for each Event; `Global Bayesian`, a single variance is sampled for all Events; `Global Fixed`, the value is given by `Std gi = Global Value`.
 
