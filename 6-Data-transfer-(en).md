@@ -188,7 +188,7 @@ Now, once the CSV file is loaded, Data may be included in an already existing Ev
 
 We can export the Data into a CSV file. On the top right in the CSV windows, there is a button <img src="images/Button_Export_CSV.png" height="22" alt="Button_Export_CSV" align="absmiddle">  
 By clicking, you can export all the Data from all the Events (but no Phase Data) in a CSV file. This one has the same format as the import one.  
-*Remember the value separator and decimal separator are set in the `Application Settings` window [4.2.8](4-Opening-ChronoModel-(en)#428-csv-format)*
+<em>Remember the value separator and decimal separator are set in the `Application Settings` window [4.2.8](4-Opening-ChronoModel-(en)#428-csv-format)</em>
 
 ### 6.1.2 Hiding the Import Data panel
 

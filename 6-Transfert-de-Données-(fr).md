@@ -188,7 +188,7 @@ Une fois le fichier CSV chargé, les Données peuvent être ajoutées à un Év�
 
 En haut à droite de la fenêtre CSV, le bouton <img src="images/Button_Export_CSV.png" height="22" alt="Button_Export_CSV" align="absmiddle"> permet d’exporter les Données dans un fichier CSV.  
 Un clic exporte toutes les Données de tous les Événements (mais pas les Phases) dans un fichier CSV, au même format que pour l’import.  
-*Rappel : le séparateur de valeurs et le séparateur décimal se règlent dans la fenêtre `Application Settings` (section [4.2.8](4-Ouvrir-ChronoModel-(fr)#428-format-csv)).*
+<em>Rappel : le séparateur de valeurs et le séparateur décimal se règlent dans la fenêtre `Application Settings` (section [4.2.8](4-Ouvrir-ChronoModel-(fr)#428-format-csv)).</em>
 
 ### 6.1.2 Masquer le panneau d’import des Données
 
